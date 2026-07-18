@@ -18,8 +18,5 @@ ansible-playbook -i inventory.ini playbook.yml
 
 ## Captura de la ejecución
 
-Agregar aquí una captura donde se muestre el PLAY RECAP con:
-
-- server1
-- server2
-- failed=0
+captura donde se muestra el PLAY RECAP con:
+![Ejecución del playbook](playbook.png)
